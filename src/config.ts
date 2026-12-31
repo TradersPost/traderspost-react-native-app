@@ -4,6 +4,3 @@ export const API: string =
 
 /** People see it when they allow the app. */
 export const APP_NAME = 'TradersPost React Native demo'
-
-/** The `scheme` of `app.json`: TradersPost sends the person back with it. It has to be one that only your app has. */
-export const SCHEME = 'io.traderspost.reactnativedemo'
