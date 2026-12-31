@@ -1,0 +1,15 @@
+{
+    "name": "traderspost-react-native-demo",
+    "description": "All accounts on iPhone, Android and the Mac",
+    "client": {
+        "language": "typescript",
+        "platform": "react-native",
+        "folder": ".",
+        "install": ["npm", "ci"],
+        "start": ["npm", "start"],
+        "demo": ["npm", "run", "demo"],
+        "test": ["npm", "test"],
+        "apiVariable": "EXPO_PUBLIC_TRADERSPOST_API",
+        "nameIn": ["app.json", "package.json", "package-lock.json"]
+    }
+}
