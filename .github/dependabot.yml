@@ -7,6 +7,14 @@ updates:
       groups:
           development:
               dependency-type: development
+      # Each version of Expo names the versions of these that work with it: `npx expo install expo@latest --fix` moves them together.
+      ignore:
+          - dependency-name: "expo*"
+          - dependency-name: "react"
+          - dependency-name: "react-dom"
+          - dependency-name: "react-native*"
+          - dependency-name: "@types/react"
+          - dependency-name: "typescript"
     - package-ecosystem: github-actions
       directory: /
       schedule:
