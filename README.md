@@ -163,8 +163,8 @@ Some ideas to ask your agent for:
 - "Give it my colors, with `setColors` of the App Kit."
 
 Before it goes in a store, give it your own name, logo, `scheme`, `bundleIdentifier` and `package` in [`app.json`](app.json): the TradersPost logo and those of
-the brokers are trademarks of their owners, and only show what TradersPost connects to. The same scheme is in
-[`config.ts`](src/config.ts). Expo has [guides](https://docs.expo.dev/deploy/build-project/) to build and submit it.
+the brokers are trademarks of their owners, and only show what TradersPost connects to. TradersPost sends people back to the app with the `scheme`, so it has to
+be one that only your app has. Expo has [guides](https://docs.expo.dev/deploy/build-project/) to build and submit it.
 
 | Command            | What it does                                                                   |
 | ------------------ | ------------------------------------------------------------------------------ |

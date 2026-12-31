@@ -8,7 +8,7 @@
         "userInterfaceStyle": "automatic",
         "ios": {
             "supportsTablet": true,
-            "bundleIdentifier": "io.traderspost.reactnativedemo",
+            "bundleIdentifier": "com.example.traderspostreactnativedemo",
             "infoPlist": {
                 "ITSAppUsesNonExemptEncryption": false,
                 "UIViewControllerBasedStatusBarAppearance": false
@@ -22,7 +22,7 @@
                 "monochromeImage": "./assets/android-icon-monochrome.png"
             },
             "predictiveBackGestureEnabled": false,
-            "package": "io.traderspost.reactnativedemo"
+            "package": "com.example.traderspostreactnativedemo"
         },
         "web": {
             "favicon": "./assets/favicon.png"
@@ -41,7 +41,7 @@
             ],
             "@traderspost/react-native"
         ],
-        "scheme": "io.traderspost.reactnativedemo",
+        "scheme": "com.example.traderspostreactnativedemo",
         "backgroundColor": "#0e141a"
     }
 }

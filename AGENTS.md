@@ -54,7 +54,7 @@ what a tap does. To make a part look different, use its options and `setColors` 
 | `src/trade/Sheets.tsx`    | What opens over the screens, with the sheets of the App Kit. The two about the chart are in `ChartSheets.tsx`                         |
 | `src/trade/SidePanel.tsx` | Beside the chart on a Mac or a tablet: the order form, the watchlist and the account                                                  |
 | `src/sign-in.ts`          | The sign-in and the client of the API                                                                                                 |
-| `src/config.ts`           | The address of the API, the name of the app and its scheme                                                                            |
+| `src/config.ts`           | The address of the API and the name of the app                                                                                        |
 | `mock/`                   | Runs the app on invented accounts. Not part of the app                                                                                |
 | `scripts/mac.ts`          | Builds and opens the Mac app                                                                                                          |
 | `test/`                   | Tests (Vitest), which run without a phone                                                                                             |
