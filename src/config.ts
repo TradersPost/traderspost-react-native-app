@@ -3,4 +3,4 @@ export const API: string =
     process.env.EXPO_PUBLIC_TRADERSPOST_API ?? 'https://api.traderspost.io'
 
 /** People see it when they allow the app. */
-export const APP_NAME = 'TradersPost React Native demo'
+export const APP_NAME = 'TradersPost Phone'

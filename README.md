@@ -1,10 +1,10 @@
-# TradersPost React Native demo
+# TradersPost Phone
 
 **A trading app for iPhone, Android and the Mac, for all your broker accounts.** Live positions and profit, charts you trade on, options, a watchlist and
 price alerts, with any broker [TradersPost](https://traderspost.io) supports. One code for all of them, built with React Native, Expo and the
 [TradersPost App Kit](https://github.com/TradersPost/traderspost-app-kit).
 
-**Made to be changed by you and your AI coding agent:** take it as the start of [your own app](#build-your-own-app-from-it).
+**An official TradersPost app, made to be changed by you and your AI coding agent:** take it as the start of [your own app](#build-your-own-app-from-it).
 
 <p>
   <img src="docs/portfolio.png" width="24%" alt="The portfolio: what the paper accounts are worth, today's profit, the accounts and the positions. All data is invented">
@@ -13,7 +13,7 @@ price alerts, with any broker [TradersPost](https://traderspost.io) supports. On
   <img src="docs/review.png" width="24%" alt="The question before an order is sent, with its estimated value">
 </p>
 
-> **A demo, not trading advice.** It trades in paper accounts unless you allow real money when you sign in, and it asks you before each order.
+> **Not trading advice.** It trades in paper accounts unless you allow real money when you sign in, and it asks you before each order.
 
 ## What it does
 
@@ -39,7 +39,7 @@ keychain, live positions and orders of every broker, a real chart, and orders th
 2. **Open the folder in your agent** and tell it what you want to make:
 
     ```text
-    Read README.md and AGENTS.md first. I want to turn this demo into my own app:
+    Read README.md and AGENTS.md first. I want to turn this app into my own:
     one screen with a large button to close each of my positions.
 
     Ask me what you need to know, and show me a short plan before you change anything.
@@ -57,8 +57,8 @@ Most agents read it by themselves.
 You need [Node](https://nodejs.org) 24 or newer, and no account. The fastest look is in a browser:
 
 ```bash
-git clone https://github.com/TradersPost/traderspost-react-native-demo.git
-cd traderspost-react-native-demo
+git clone https://github.com/TradersPost/traderspost-react-native-app.git
+cd traderspost-react-native-app
 npm ci
 npm run demo
 ```
@@ -174,8 +174,8 @@ be one that only your app has. Expo has [guides](https://docs.expo.dev/deploy/bu
 | `npm run ios`      | Runs it with your TradersPost account. `npm run android` and `npm run mac` too |
 | `npm run check`    | Lint, types, tests and the bundles for both                                    |
 
-For a web app, see the [chart demo](https://github.com/TradersPost/traderspost-chart-demo) and the
-[portfolio demo](https://github.com/TradersPost/traderspost-portfolio-demo).
+For a web app, see the [Chart app](https://github.com/TradersPost/traderspost-chart-app) and the
+[Portfolio app](https://github.com/TradersPost/traderspost-portfolio-app).
 
 ## Contributing
 
